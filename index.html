@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <div class="page">
+       <nav class="nav-buttons">
+        <a href="logo.html" target="_blank"><button>
+        <img src="image.png" width="100" height="100" alt="Logo">
+        <div>ASSEMBLY BELIEVERS CHURCH (ABC) GLOBAL UBUNGO MSEWE</div>
+        <ul class="nav-links">
+          <button><a href="home.html">Home</a></button>
+          <button><a href="register.html">Register</a></button>
+          <button><a href="contact.html">Contact Us</a></button>
+        </ul>
+      </nav> 
+      <h1>Registration Form</h1>
+      <form id="registerForm">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+
+        <label>Gender:</label>
+        <div class="option-group">
+          <input type="radio" id="male" name="gender" value="male">
+          <label for="male">Male</label>
+        </div>
+        <div class="option-group">
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female">Female</label>
+        </div>
+
+        <label for="maritalStatus">Marital Status:</label>
+        <select id="maritalStatus" name="maritalStatus">
+          <option value="">Select...</option>
+          <option value="single">Single</option>
+          <option value="couple">Couple</option> 
+          <option value="married">Married</option>
+        </select>
+
+        <label>Country:</label>
+        <div class="option-group">
+          <input type="checkbox" id="tanzania" name="country" value="Tanzania">
+          <label for="tanzania">Tanzania</label>
+        </div>
+        <div class="option-group">
+          <input type="checkbox" id="non" name="country" value="Non">
+          <label for="non">Non</label>
+        </div>
+
+        <div class="button-group">
+          <input type="submit" value="Register">
+          <input type="reset" value="Forgot password">
+        </div>
+
+        <div id="message" class="message" aria-live="polite"></div>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
